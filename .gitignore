@@ -1,0 +1,10 @@
+# generated data - don't push intermediate CSVs
+simulations/
+
+# keep the final plot
+!output/
+
+# python
+__pycache__/
+*.pyc
+.snakemake/

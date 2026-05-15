@@ -1,0 +1,16 @@
+# change n to test a different population range (1 to n)
+# add entries to k_values to add more boxes to the plot
+# repeats = how many times each k is sampled (gives the box its spread)
+ 
+n: 2000
+repeats: 10
+k_values:
+  - 5
+  - 10
+  - 25
+  - 50
+  - 100
+  - 200
+  - 1000
+  - 2000
+ 
